@@ -1,4 +1,4 @@
-# Atividades de Laboratório - Controle de Fluxo Avançado em Kotlin
+# Controle de Fluxo Avançado em Kotlin
 
 ## Atividades
 
